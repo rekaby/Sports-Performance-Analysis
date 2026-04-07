@@ -1,0 +1,14 @@
+# Python System Folders (The stuff causing the error)
+venv/
+venv/Lib/
+venv/Scripts/
+venv/Include/
+
+__pycache__/
+
+# Large Media Files
+*.mp4
+
+# Data Folders
+Training_position1/
+Training_position2/
